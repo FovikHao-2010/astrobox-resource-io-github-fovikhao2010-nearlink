@@ -3,7 +3,7 @@
     "id": "io.github.fovikhao2010.nearlink",
     "restype": "quick_app",
     "name": "星芽近连",
-    "description": "星芽近连——两台设备靠近就能聊。蓝牙直连，不用手机、不用网络：两台设备都打开星芽近连，靠近一点就能发现对方，点「连接」开始聊天。快捷语一键发送，也能用九键/26键键盘打字；还能玩石头剪刀布对战，两边都出拳后自动判胜负，先赢 5 局是冠军。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。\n\n【重要：需要先装 Astrolink 模块】本应用的蓝牙直连依赖 Astrolink（Canopus 原生模块），模块不随本应用附带，需要先把 Astrolink 模块装到设备并启用，两台设备都要装。模块的获取与安装说明见本页链接表单里的「Astrolink 模块」。REDMI Watch 6 已验证固件为 3.100.043，固件版本对不上时模块可能不工作。没装模块时打开本应用会显示安装说明页，不会崩溃，装好模块后重新打开即可。\n\n功能：附近设备搜索（带信号强度）、近距离聊天、快捷语、九键/26键键盘、星芽猜拳对战与比分。星芽小精灵形象为作者原创。",
+    "description": "星芽近连——两台设备靠近就能聊。蓝牙直连，不用手机、不用网络：两台设备都打开星芽近连，靠近一点就能发现对方，点「连接」开始聊天。快捷语一键发送，也能用九键/26键键盘打字；还能玩石头剪刀布对战，两边都出拳后自动判胜负，先赢 5 局是冠军。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。\n\n【重要：需要先装 Astrolink 模块】本应用的蓝牙直连依赖 Astrolink（Canopus 原生模块），模块不随本应用附带，需要先把 Astrolink 模块装到设备并启用，两台设备都要装。模块的获取与安装说明见本页链接表单里的「Astrolink 模块」。REDMI Watch 6 已验证固件为 3.100.043，固件版本对不上时模块可能不工作。没装模块时打开本应用会显示安装说明页，不会崩溃，装好模块后重新打开即可。\n\n功能：附近设备搜索（带信号强度）、近距离聊天、快捷语、九键/26键键盘、星芽猜拳对战与比分。星芽小精灵形象为作者原创。\n\n【安装说明】安装本应用时请一并安装推荐的 Astrolink 模块（安装时勾选一并安装），装好后重新打开本应用即可蓝牙直连。REDMI Watch 6 不支持模块，可不装。\n\n不懂的进群问，群号1142218544。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -11,7 +11,7 @@
       "media/preview-ip.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover-v16.png",
+    "cover": "media/cover-v22-nearlink.png",
     "author": [
       {
         "name": "z6wnhnr27s",
@@ -64,5 +64,14 @@
       "versionCode": 2
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    }
+  }
 }
