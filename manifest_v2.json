@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/xingya-nearlink-v1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-watch.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        },
         {
           "version": "1.0.0",
           "content": "首次发布：两块表蓝牙直连聊天（快捷语+九键/26键键盘）与石头剪刀布对战（先赢5局）。需先安装 Astrolink 模块（两块表都要装），REDMI Watch 6 已验证固件 3.100.043。"
@@ -39,29 +43,57 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/nearlink-v1.1.0-xmb10-xmb11.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/nearlink-v1.1.0-xmb9p-xmb10p.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        },
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/nearlink-v1.1.0-xmb10-xmb11.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.1.0",
-      "file_name": "downloads/nearlink-v1.1.0-xmb9.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-xmb9.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0：新增「断开 / 重连」按钮，断开后可一键重连上次的对方；每个界面新增「退出」按钮，退出时正确释放蓝牙连接；修复连接释放与防卡死问题，搜索/连接/发送更稳定。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/nearlink-v1.1.0-xmb9p-xmb10p.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/nearlink-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 3
     }
   },
   "ext": {
